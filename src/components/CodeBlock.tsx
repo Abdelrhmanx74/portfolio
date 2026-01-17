@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Highlight, { defaultProps } from "prism-react-renderer";
 import type { Language } from "prism-react-renderer";
 import { ChevronDown, ChevronUp } from "lucide-react";
@@ -13,6 +13,13 @@ type Props = {
 
 export function CodeBlock({ code, language = "tsx" }: Props) {
   const [importsCollapsed, setImportsCollapsed] = useState(true);
+  const scrollRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (scrollRef.current) {
+      scrollRef.current.scrollTop = 0;
+    }
+  }, [code]);
 
   return (
     <Highlight
@@ -36,17 +43,20 @@ export function CodeBlock({ code, language = "tsx" }: Props) {
             inImport = true;
             importLineIndices.push(i);
           } else if (inImport) {
-            if (lineText.includes(";")) {
+            if (lineText.includes("from") || lineText.includes(";")) {
               importLineIndices.push(i);
               inImport = false;
-            } else {
+            } else if (lineText.trim() === "" || lineText.startsWith(" ")) {
               importLineIndices.push(i);
+            } else {
+              inImport = false;
             }
           }
         });
 
         return (
           <div
+            ref={scrollRef}
             className="max-h-[70vh]  overflow-x-auto"
             onWheel={(e) => e.stopPropagation()}
           >
