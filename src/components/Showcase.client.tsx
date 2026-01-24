@@ -7,7 +7,6 @@ import React, {
   useState,
   useCallback,
 } from "react";
-import dynamic from "next/dynamic";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -20,12 +19,7 @@ import {
 } from "@/components/ui/dialog";
 import { useIsMobile } from "@/hooks/use-mobile";
 
-const CodeBlock = dynamic(() => import("@/components/CodeBlock"), {
-  ssr: false,
-  loading: () => (
-    <div className="p-6 text-xs text-muted-foreground">Loading snippet…</div>
-  ),
-});
+import CodeBlock from "@/components/CodeBlock";
 
 export type ShowcaseItem = {
   id: string;
@@ -226,7 +220,7 @@ export default function ShowcaseClient({ highlights }: ShowcaseClientProps) {
           open={open}
           onOpenChange={(newOpen) => {
             if (!newOpen) {
-              router.replace(window.location.pathname, { scroll: false });
+              router.replace("/", { scroll: false });
             }
           }}
         >
