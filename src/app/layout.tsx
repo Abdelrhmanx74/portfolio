@@ -20,11 +20,11 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Abdelrhman Mahmoud | Frontend Developer",
+  title: "Abdelrhman Mahmoud | Web Developer",
   description:
-    "Frontend developer specializing in React, Next.js, and TypeScript. Building fast, scalable web applications with modern technologies.",
+    "Web developer specializing in React, Next.js, and TypeScript. Building fast, scalable web applications with modern technologies.",
   keywords: [
-    "Frontend Developer",
+    "Web Developer",
     "React",
     "Next.js",
     "TypeScript",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "Abdelrhman Mahmoud",
     "Next.js developer",
     "React developer",
-    "frontend engineer portfolio",
+    "Web engineer portfolio",
     "Egypt",
     "Alexandria",
   ],
@@ -45,9 +45,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    title: "Abdelrhman Mahmoud | Frontend Developer",
-    description:
-      "Frontend developer specializing in React, Next.js, and TypeScript",
+    title: "Abdelrhman Mahmoud | Web Developer",
+    description: "Web developer specializing in React, Next.js, and TypeScript",
     siteName: "Abdelrhman Mahmoud Portfolio",
     images: [
       {
@@ -61,9 +60,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@abdelrhmanx74",
-    title: "Abdelrhman Mahmoud | Frontend Developer",
-    description:
-      "Frontend developer specializing in React, Next.js, and TypeScript",
+    title: "Abdelrhman Mahmoud | Web Developer",
+    description: "Web developer specializing in React, Next.js, and TypeScript",
     images: [absoluteAsset("/me.jpg")],
   },
   robots: {
@@ -97,9 +95,9 @@ export default function RootLayout({
     name: "Abdelrhman Mahmoud",
     url: siteUrl,
     image: heroImage,
-    jobTitle: "Frontend Developer",
+    jobTitle: "Web Developer",
     description:
-      "Frontend developer specializing in React, Next.js, and TypeScript, building fast, scalable web applications.",
+      "Web developer specializing in React, Next.js, and TypeScript, building fast, scalable web applications.",
     sameAs: [
       "https://linkedin.com/in/abdelrhmanx74",
       "https://github.com/abdelrhmanx74",

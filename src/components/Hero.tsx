@@ -15,8 +15,8 @@ export function Hero() {
               <h1 className="text-2xl font-bold mb-4">Abdelrhman Mahmoud</h1>
               <div className="w-60 h-60 md:w-48 md:h-48 bg-muted border border-border flex items-center justify-center text-6xl overflow-hidden rounded-full">
                 <Image
-                  src={asset('/me.jpg')}
-                  alt="Abdelrhman Mahmoud - Frontend Developer"
+                  src={asset("/me.jpg")}
+                  alt="Abdelrhman Mahmoud - Web Developer"
                   width={220}
                   height={220}
                   priority
@@ -33,8 +33,8 @@ export function Hero() {
             {/* Desktop: original layout */}
             <div className="w-32 h-32 md:w-40 md:h-40 bg-muted border border-border hidden sm:flex items-center justify-center text-6xl overflow-hidden">
               <Image
-                src={asset('/me.jpg')}
-                alt="Abdelrhman Mahmoud - Frontend Developer"
+                src={asset("/me.jpg")}
+                alt="Abdelrhman Mahmoud - Web Developer"
                 width={160}
                 height={160}
                 priority
@@ -46,7 +46,7 @@ export function Hero() {
                 className="text-xs sm:text-sm md:text-base text-muted-foreground mb-2"
                 data-testid="text-hero-intro"
               >
-                Abdelrhman Mahmoud, Frontend Developer
+                Abdelrhman Mahmoud, Web Developer
               </p>
               <p
                 className="text-xs sm:text-sm md:text-base leading-relaxed"
@@ -73,10 +73,10 @@ export function Hero() {
               className="text-xs sm:text-sm md:text-base leading-relaxed"
               data-testid="text-hero-about"
             >
-              I'm a self-taught frontend developer with a hands-on approach and
-              an appreciation for clean, scalable UI. I recently left Dabbo Tech
-              to focus on my final year of high school, and now I&apos;m ready
-              to jump back into the workforce. I&apos;m not attending college —
+              I'm a self-taught Web developer with a hands-on approach and an
+              appreciation for clean, scalable UI. I recently left Dabbo Tech to
+              focus on my final year of high school, and now I&apos;m ready to
+              jump back into the workforce. I&apos;m not attending college —
               I&apos;m learning backend development (Express, NestJS) instead,
               getting myself semi-ready for a full-stack role. I care about best
               practices, developer experience, and writing code that&apos;s
